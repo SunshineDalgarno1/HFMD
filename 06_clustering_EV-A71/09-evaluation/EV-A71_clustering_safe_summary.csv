@@ -1,0 +1,6 @@
+Algorithm,Number_of_Sequences,Number_of_Cluster,smallest_cluster,largest_cluster,average_cluster_size,median_cluster_size,number_of_unclustered_sequences,Average_distance_to_nearest_centroid,cluster_per_species,cluster_per_genus
+HDBSCAN,34,2,13,21,17.00,17.0,0,--,--,--
+sumaclust,34,7,2,13,4.00,2.0,6,--,--,--
+cd-hit-est,34,7,2,11,4.14,2.0,5,--,--,--
+MMseqs2,34,6,2,13,5.00,4.0,4,--,--,--
+vclust,34,6,2,17,4.83,2.0,5,--,--,--

@@ -1,0 +1,9 @@
+[01;33mViralClust WARNING -- 2026-03-19 19:04:14 -- The output directory exists. Files will be overwritten.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Starting to cluster you data. Stay tuned.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Determining k-mer profiles for all sequences.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Clustering with PCA and HDBSCAN.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- The 53 sequences were clustered into 4 groups.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- There are 0 sequences unclustered.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Extracting centroid sequences.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Generating clustered sequence file.[0m
+[01;37mViralClust INFO -- 2026-03-19 19:04:14 -- Cleaning temporary files.[0m

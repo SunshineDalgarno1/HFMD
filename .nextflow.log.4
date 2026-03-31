@@ -1,0 +1,242 @@
+Mar-19 19:04:08.755 [main] DEBUG nextflow.cli.Launcher - $> nextflow run /home/parinya/EIDCC/batcov/viralclust/viralclust.nf --fasta /home/parinya/EIDCC/HFMD/01_fasta/safe_for_clustering/CV-A6_clustering_safe.fasta --output /home/parinya/EIDCC/HFMD/06_clustering_CV-A6
+Mar-19 19:04:08.847 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.3
+Mar-19 19:04:08.863 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/parinya/.nextflow/plugins; core-plugins: nf-amazon@3.4.3,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.4,nf-k8s@1.2.2,nf-tower@1.17.4,nf-wave@1.16.1
+Mar-19 19:04:08.881 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Mar-19 19:04:08.882 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Mar-19 19:04:08.884 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Mar-19 19:04:08.894 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Mar-19 19:04:08.982 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Mar-19 19:04:09.002 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /home/parinya/EIDCC/batcov/viralclust/nextflow.config
+Mar-19 19:04:09.004 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/parinya/EIDCC/batcov/viralclust/nextflow.config
+Mar-19 19:04:09.022 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Mar-19 19:04:09.549 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Mar-19 19:04:09.549 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Mar-19 19:04:09.559 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/parinya/.nextflow/secrets/store.json
+Mar-19 19:04:09.562 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@2404b5a] - activable => nextflow.secret.LocalSecretsProvider@2404b5a
+Mar-19 19:04:09.563 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Mar-19 19:04:09.575 [main] DEBUG nextflow.cli.CmdRun - Launching `/home/parinya/EIDCC/batcov/viralclust/viralclust.nf` [high_nobel] DSL2 - revision: adda9dbaf5
+Mar-19 19:04:09.606 [main] DEBUG nextflow.Session - Session UUID: f8c90614-1b96-487f-b2a2-ed4b4d9c1f2e
+Mar-19 19:04:09.606 [main] DEBUG nextflow.Session - Run name: high_nobel
+Mar-19 19:04:09.607 [main] DEBUG nextflow.Session - Executor pool size: 32
+Mar-19 19:04:09.613 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Mar-19 19:04:09.623 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-19 19:04:09.638 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.3 build 10983
+  Created: 22-01-2026 15:34 UTC (22:34 GMT+07:00)
+  System: Linux 5.15.146.1-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 23.0.2-internal-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 423872@DESKTOP-PG0RTPH [127.0.1.1]
+  CPUs: 32 - Mem: 125.5 GB (4.1 GB) - Swap: 32 GB (32 GB)
+Mar-19 19:04:09.652 [main] DEBUG nextflow.Session - Work-dir: /tmp/nextflow-work-parinya [ext2/ext3]
+Mar-19 19:04:09.671 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Mar-19 19:04:09.677 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Mar-19 19:04:09.679 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Mar-19 19:04:09.702 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Mar-19 19:04:09.707 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 33; maxThreads: 1000
+Mar-19 19:04:09.756 [main] DEBUG nextflow.Session - Session start
+Mar-19 19:04:10.066 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Mar-19 19:04:10.069 [main] INFO  nextflow.script.BaseScript -  
+Mar-19 19:04:10.070 [main] INFO  nextflow.script.BaseScript - [32mProfile: standard[0m
+Mar-19 19:04:10.070 [main] INFO  nextflow.script.BaseScript -  
+Mar-19 19:04:10.071 [main] INFO  nextflow.script.BaseScript - [2mCurrent User: parinya
+Mar-19 19:04:10.071 [main] INFO  nextflow.script.BaseScript - Nextflow-version: 25.10.3
+Mar-19 19:04:10.071 [main] INFO  nextflow.script.BaseScript - Starting time: 2026-03-19T19:04:09.687055765+07:00
+Mar-19 19:04:10.072 [main] INFO  nextflow.script.BaseScript - Workdir location:
+Mar-19 19:04:10.073 [main] INFO  nextflow.script.BaseScript -   /tmp/nextflow-work-parinya
+Mar-19 19:04:10.073 [main] INFO  nextflow.script.BaseScript - Launchdir location:
+Mar-19 19:04:10.073 [main] INFO  nextflow.script.BaseScript -   /home/parinya/EIDCC/HFMD
+Mar-19 19:04:10.073 [main] INFO  nextflow.script.BaseScript - Configuration files:
+Mar-19 19:04:10.074 [main] INFO  nextflow.script.BaseScript -   [/home/parinya/EIDCC/batcov/viralclust/nextflow.config]
+Mar-19 19:04:10.074 [main] INFO  nextflow.script.BaseScript - Path for database:
+Mar-19 19:04:10.075 [main] INFO  nextflow.script.BaseScript -  /home/parinya/EIDCC/batcov/viralclust/data[0m
+Mar-19 19:04:10.075 [main] INFO  nextflow.script.BaseScript -  
+Mar-19 19:04:10.076 [main] INFO  nextflow.script.BaseScript - [2mCPUs to use: 1, maximal CPUs to use: 32[0m
+Mar-19 19:04:10.077 [main] INFO  nextflow.script.BaseScript -  
+Mar-19 19:04:10.133 [main] INFO  nextflow.Nextflow - VIRALCLUST -- CLUSTER YOUR VIRUSES
+==================================
+Input File:             /home/parinya/EIDCC/HFMD/01_fasta/safe_for_clustering/CV-A6_clustering_safe.fasta
+Output path:            /home/parinya/EIDCC/HFMD/06_clustering_CV-A6
+CPUs used:              1
+
+cd-hit-est parameters:  -c 0.9
+HDBSCAN parameters:     -k 7
+sumaclust parameters:     -t 0.9
+vclust parameters:     --id 0.9
+MMSeqs2 parameters:     --min-seq-id 0.9
+
+
+
+Mar-19 19:04:10.694 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:sortseq` matches labels `sortseq` for process with name preprocessing:sort_sequences
+Mar-19 19:04:10.697 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.697 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.704 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Mar-19 19:04:10.709 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=32; memory=16 GB; capacity=32; pollInterval=100ms; dumpInterval=5m
+Mar-19 19:04:10.711 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Mar-19 19:04:10.724 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'preprocessing:sort_sequences': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.741 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:remove` matches labels `remove` for process with name preprocessing:remove_redundancy
+Mar-19 19:04:10.742 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.742 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.743 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'preprocessing:remove_redundancy': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.748 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:hdbscan` matches labels `hdbscan` for process with name clustering:hdbscan_wf:hdbscan
+Mar-19 19:04:10.749 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.749 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.750 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:hdbscan_wf:hdbscan': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.755 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:cdhit` matches labels `cdhit` for process with name clustering:cd_hit_est_wf:cdhit
+Mar-19 19:04:10.756 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.756 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.757 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:cd_hit_est_wf:cdhit': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.765 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:sumaclust` matches labels `sumaclust` for process with name clustering:sumaclust_wf:sumaclust
+Mar-19 19:04:10.767 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.767 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.768 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:sumaclust_wf:sumaclust': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.772 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:vclust` matches labels `vclust` for process with name clustering:vclust_wf:vclust
+Mar-19 19:04:10.773 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.774 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.774 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:vclust_wf:vclust': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.780 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:mmseqs` matches labels `mmseqs` for process with name clustering:mmseqs_wf:mmseqs
+Mar-19 19:04:10.781 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.781 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.782 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:mmseqs_wf:mmseqs': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.805 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:revComp` matches labels `revComp` for process with name clustering:reverseComp
+Mar-19 19:04:10.805 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.806 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.806 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'clustering:reverseComp': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.825 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:evaluate` matches labels `evaluate` for process with name evaluation:evaluate_cluster
+Mar-19 19:04:10.826 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.826 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.826 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'evaluation:evaluate_cluster': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.833 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:evalMerger` matches labels `evalMerger` for process with name evaluation:merge_evaluation
+Mar-19 19:04:10.833 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Mar-19 19:04:10.833 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-19 19:04:10.834 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'evaluation:merge_evaluation': maxForks=0; fair=false; array=0
+Mar-19 19:04:10.837 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: clustering:reverseComp, preprocessing:sort_sequences, evaluation:evaluate_cluster, preprocessing:remove_redundancy, sumaclust, mafft, clustering:cd_hit_est_wf:cdhit, remove_redundancy, clustering:mmseqs_wf:mmseqs, clustering:vclust_wf:vclust, vclust, evaluation:merge_evaluation, generate_html, clustering:hdbscan_wf:hdbscan, nwdisplay, mmseqs, hdbscan, concat_goi, merge_evaluation, cdhit, fasttree, clustering:sumaclust_wf:sumaclust, reverseComp, sort_sequences, evaluate_cluster
+Mar-19 19:04:10.838 [main] DEBUG nextflow.Session - Igniting dataflow network (31)
+Mar-19 19:04:10.845 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > preprocessing:sort_sequences
+Mar-19 19:04:10.845 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > preprocessing:remove_redundancy
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:hdbscan_wf:hdbscan
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:cd_hit_est_wf:cdhit
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:sumaclust_wf:sumaclust
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:vclust_wf:vclust
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:mmseqs_wf:mmseqs
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > clustering:reverseComp
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > evaluation:evaluate_cluster
+Mar-19 19:04:10.846 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > evaluation:merge_evaluation
+Mar-19 19:04:10.847 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_9962799629d60f69: /home/parinya/EIDCC/batcov/viralclust/modules/mmseqs.nf
+  Script_ef87c7ac2b538c1e: /home/parinya/EIDCC/batcov/viralclust/modules/vclust.nf
+  Script_2c5a79eb070e4453: /home/parinya/EIDCC/batcov/viralclust/modules/remove_redundancy.nf
+  Script_c66a19873c409764: /home/parinya/EIDCC/batcov/viralclust/modules/sumaclust.nf
+  Script_3c546f5454938300: /home/parinya/EIDCC/batcov/viralclust/modules/hdbscan.nf
+  Script_ed96a3464a86048d: /home/parinya/EIDCC/batcov/viralclust/modules/mafft.nf
+  Script_b5a89923a1ca11ec: /home/parinya/EIDCC/batcov/viralclust/modules/fasttree.nf
+  Script_eb728ffe38ed5cb4: /home/parinya/EIDCC/batcov/viralclust/viralclust.nf
+  Script_9692d9844fe66e9a: /home/parinya/EIDCC/batcov/viralclust/modules/generate_html.nf
+  Script_90024f2c1e07e937: /home/parinya/EIDCC/batcov/viralclust/modules/sortsequences.nf
+  Script_053c72129e8e4fdf: /home/parinya/EIDCC/batcov/viralclust/modules/reverseComp.nf
+  Script_b41f967345bdbe73: /home/parinya/EIDCC/batcov/viralclust/modules/evaluate.nf
+  Script_6bc50ca3f311f586: /home/parinya/EIDCC/batcov/viralclust/modules/cdhit.nf
+  Script_4f2f66faca1e425f: /home/parinya/EIDCC/batcov/viralclust/modules/nwutils.nf
+Mar-19 19:04:10.847 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Mar-19 19:04:10.847 [main] DEBUG nextflow.Session - Session await
+Mar-19 19:04:10.884 [Actor Thread 25] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/python3.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-57d0a20b2c23e5f80846d23ae2290db0
+Mar-19 19:04:10.919 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:10.921 [Task submitter] INFO  nextflow.Session - [3b/069794] Submitted process > preprocessing:sort_sequences (1)
+Mar-19 19:04:11.696 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: preprocessing:sort_sequences (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/3b/06979463f8692341c11c7a392059e6]
+Mar-19 19:04:11.696 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-19 19:04:11.706 [Actor Thread 33] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/mmseqs.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-d1c13ba4ae1c0b423d60c8ecbf2e58fe
+Mar-19 19:04:11.711 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:11.711 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-19 19:04:11.711 [Task submitter] INFO  nextflow.Session - [5d/4bee29] Submitted process > preprocessing:remove_redundancy (1)
+Mar-19 19:04:12.657 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: preprocessing:remove_redundancy (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/5d/4bee29892e0f194e1ac5672db4ed7f]
+Mar-19 19:04:12.664 [Actor Thread 33] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/hdbscan.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-6c30fc18253c93618dfe73d63dcc41e1
+Mar-19 19:04:12.666 [Actor Thread 23] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/sumaclust.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-1de62976504384928d811de7917010f2
+Mar-19 19:04:12.666 [Actor Thread 19] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/cdhit.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-f9b2914c1c78351cc1719e64dcc1ebb3
+Mar-19 19:04:12.667 [Actor Thread 19] DEBUG nextflow.conda.CondaCache - conda found local env for environment=/home/parinya/EIDCC/batcov/viralclust/envs/vsearch.yml; path=/home/parinya/EIDCC/batcov/viralclust/conda/env-bdbc2015c94e1bc104ff525e765ed086
+Mar-19 19:04:12.670 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:12.670 [Task submitter] INFO  nextflow.Session - [48/7f1a2e] Submitted process > clustering:hdbscan_wf:hdbscan (1)
+Mar-19 19:04:12.674 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:12.675 [Task submitter] INFO  nextflow.Session - [c0/2cd32f] Submitted process > clustering:mmseqs_wf:mmseqs (1)
+Mar-19 19:04:12.678 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:12.678 [Task submitter] INFO  nextflow.Session - [4b/9b5bb2] Submitted process > clustering:cd_hit_est_wf:cdhit (1)
+Mar-19 19:04:12.682 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:12.683 [Task submitter] INFO  nextflow.Session - [e7/2bb951] Submitted process > clustering:sumaclust_wf:sumaclust (1)
+Mar-19 19:04:12.688 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:12.688 [Task submitter] INFO  nextflow.Session - [29/6709a1] Submitted process > clustering:vclust_wf:vclust (1)
+Mar-19 19:04:13.817 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: clustering:cd_hit_est_wf:cdhit (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/4b/9b5bb20db3b01a7c33d547021233fa]
+Mar-19 19:04:13.871 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: clustering:mmseqs_wf:mmseqs (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/c0/2cd32f07aad6b59c92642ff957528e]
+Mar-19 19:04:13.976 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: clustering:sumaclust_wf:sumaclust (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/e7/2bb95105d53599b4ae5db96151c390]
+Mar-19 19:04:14.746 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: clustering:hdbscan_wf:hdbscan (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/48/7f1a2ea1862583dc9ba18c47b8f565]
+Mar-19 19:04:14.759 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:14.760 [Task submitter] INFO  nextflow.Session - [6e/ff9268] Submitted process > clustering:reverseComp (1)
+Mar-19 19:04:14.761 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:14.763 [Task submitter] INFO  nextflow.Session - [af/3634e2] Submitted process > clustering:reverseComp (4)
+Mar-19 19:04:14.765 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:14.766 [Task submitter] INFO  nextflow.Session - [9c/69ae90] Submitted process > clustering:reverseComp (2)
+Mar-19 19:04:14.768 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:14.768 [Task submitter] INFO  nextflow.Session - [17/510f84] Submitted process > clustering:reverseComp (3)
+Mar-19 19:04:15.688 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: clustering:reverseComp (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/6e/ff926819e28dfb35b70118c3987102]
+Mar-19 19:04:15.697 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 11; name: clustering:reverseComp (4); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/af/3634e2643ed8112cf6ed5ed736b169]
+Mar-19 19:04:15.709 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: clustering:reverseComp (2); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/9c/69ae904344ca2c80d2418f782f842d]
+Mar-19 19:04:15.710 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 10; name: clustering:reverseComp (3); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/17/510f84cad474f964332088bc87e628]
+Mar-19 19:04:20.469 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: clustering:vclust_wf:vclust (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/29/6709a1d9c911b744ded27bdd3a4190]
+Mar-19 19:04:20.471 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:20.472 [Task submitter] INFO  nextflow.Session - [ee/a43302] Submitted process > evaluation:evaluate_cluster (2)
+Mar-19 19:04:21.434 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 13; name: evaluation:evaluate_cluster (2); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/ee/a43302c5b354f6a22e33231b0d8f26]
+Mar-19 19:04:21.435 [TaskFinalizer-2] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (2)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/ee/a43302c5b354f6a22e33231b0d8f26/cd-hit-est_taxonomy_info.txt` (pattern: `cd-hit-est_taxonomy_info.txt`)
+Mar-19 19:04:21.435 [TaskFinalizer-2] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (2)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/ee/a43302c5b354f6a22e33231b0d8f26/cd-hit-est_clusterMetaInfo.txt` (pattern: `cd-hit-est_clusterMetaInfo.txt`)
+Mar-19 19:04:21.435 [TaskFinalizer-2] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (2)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/ee/a43302c5b354f6a22e33231b0d8f26/WARNING.txt` (pattern: `WARNING.txt`)
+Mar-19 19:04:21.436 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:21.436 [Task submitter] INFO  nextflow.Session - [a3/3f33c1] Submitted process > evaluation:evaluate_cluster (1)
+Mar-19 19:04:21.471 [TaskFinalizer-2] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<1>
+Mar-19 19:04:21.472 [TaskFinalizer-2] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<2>
+Mar-19 19:04:21.472 [TaskFinalizer-2] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<3>
+Mar-19 19:04:22.414 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 12; name: evaluation:evaluate_cluster (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/a3/3f33c166cc37fa81ce1f57f736d1cb]
+Mar-19 19:04:22.415 [TaskFinalizer-3] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (1)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a3/3f33c166cc37fa81ce1f57f736d1cb/HDBSCAN_taxonomy_info.txt` (pattern: `HDBSCAN_taxonomy_info.txt`)
+Mar-19 19:04:22.415 [TaskFinalizer-3] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (1)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a3/3f33c166cc37fa81ce1f57f736d1cb/HDBSCAN_clusterMetaInfo.txt` (pattern: `HDBSCAN_clusterMetaInfo.txt`)
+Mar-19 19:04:22.416 [TaskFinalizer-3] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (1)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a3/3f33c166cc37fa81ce1f57f736d1cb/WARNING.txt` (pattern: `WARNING.txt`)
+Mar-19 19:04:22.416 [TaskFinalizer-3] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<1>
+Mar-19 19:04:22.416 [TaskFinalizer-3] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<2>
+Mar-19 19:04:22.416 [TaskFinalizer-3] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<3>
+Mar-19 19:04:22.417 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:22.417 [Task submitter] INFO  nextflow.Session - [59/93eeba] Submitted process > evaluation:evaluate_cluster (4)
+Mar-19 19:04:23.385 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 15; name: evaluation:evaluate_cluster (4); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/59/93eeba4026630f9c9db0e5db4137fb]
+Mar-19 19:04:23.386 [TaskFinalizer-4] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (4)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/59/93eeba4026630f9c9db0e5db4137fb/MMseqs2_taxonomy_info.txt` (pattern: `MMseqs2_taxonomy_info.txt`)
+Mar-19 19:04:23.387 [TaskFinalizer-4] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (4)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/59/93eeba4026630f9c9db0e5db4137fb/MMseqs2_clusterMetaInfo.txt` (pattern: `MMseqs2_clusterMetaInfo.txt`)
+Mar-19 19:04:23.387 [TaskFinalizer-4] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (4)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/59/93eeba4026630f9c9db0e5db4137fb/WARNING.txt` (pattern: `WARNING.txt`)
+Mar-19 19:04:23.387 [TaskFinalizer-4] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<1>
+Mar-19 19:04:23.388 [TaskFinalizer-4] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<2>
+Mar-19 19:04:23.388 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:23.388 [TaskFinalizer-4] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<3>
+Mar-19 19:04:23.388 [Task submitter] INFO  nextflow.Session - [a8/a54176] Submitted process > evaluation:evaluate_cluster (3)
+Mar-19 19:04:23.858 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 14; name: evaluation:evaluate_cluster (3); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/a8/a54176315ec7d4444f30f11ab7be8d]
+Mar-19 19:04:23.859 [TaskFinalizer-5] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (3)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a8/a54176315ec7d4444f30f11ab7be8d/sumaclust_taxonomy_info.txt` (pattern: `sumaclust_taxonomy_info.txt`)
+Mar-19 19:04:23.860 [TaskFinalizer-5] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (3)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a8/a54176315ec7d4444f30f11ab7be8d/sumaclust_clusterMetaInfo.txt` (pattern: `sumaclust_clusterMetaInfo.txt`)
+Mar-19 19:04:23.860 [TaskFinalizer-5] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (3)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/a8/a54176315ec7d4444f30f11ab7be8d/WARNING.txt` (pattern: `WARNING.txt`)
+Mar-19 19:04:23.861 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:23.861 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<1>
+Mar-19 19:04:23.861 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<2>
+Mar-19 19:04:23.861 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<3>
+Mar-19 19:04:23.861 [Task submitter] INFO  nextflow.Session - [0e/e7f3e4] Submitted process > clustering:reverseComp (5)
+Mar-19 19:04:24.704 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: clustering:reverseComp (5); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/0e/e7f3e4be943dd32ea92041a20ff931]
+Mar-19 19:04:24.707 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:24.707 [Task submitter] INFO  nextflow.Session - [b6/e3cc06] Submitted process > evaluation:evaluate_cluster (5)
+Mar-19 19:04:25.665 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: evaluation:evaluate_cluster (5); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/b6/e3cc06d1b2517e12a8d98d8a8d3306]
+Mar-19 19:04:25.666 [TaskFinalizer-7] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (5)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/b6/e3cc06d1b2517e12a8d98d8a8d3306/vclust_taxonomy_info.txt` (pattern: `vclust_taxonomy_info.txt`)
+Mar-19 19:04:25.667 [TaskFinalizer-7] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (5)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/b6/e3cc06d1b2517e12a8d98d8a8d3306/vclust_clusterMetaInfo.txt` (pattern: `vclust_clusterMetaInfo.txt`)
+Mar-19 19:04:25.667 [TaskFinalizer-7] DEBUG n.processor.TaskFileCollector - Process `evaluation:evaluate_cluster (5)` is unable to find [UnixPath]: `/tmp/nextflow-work-parinya/b6/e3cc06d1b2517e12a8d98d8a8d3306/WARNING.txt` (pattern: `WARNING.txt`)
+Mar-19 19:04:25.667 [TaskFinalizer-7] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<1>
+Mar-19 19:04:25.667 [TaskFinalizer-7] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<2>
+Mar-19 19:04:25.667 [TaskFinalizer-7] DEBUG nextflow.processor.TaskProcessor - Process evaluation:evaluate_cluster > Skipping output binding because one or more optional files are missing: fileoutparam<3>
+Mar-19 19:04:25.677 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-19 19:04:25.677 [Task submitter] INFO  nextflow.Session - [b8/aef9c1] Submitted process > evaluation:merge_evaluation (1)
+Mar-19 19:04:26.508 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: evaluation:merge_evaluation (1); status: COMPLETED; exit: 0; error: -; workDir: /tmp/nextflow-work-parinya/b8/aef9c1ec4756395d11ef6ebae2f1e8]
+Mar-19 19:04:26.511 [main] DEBUG nextflow.Session - Session await > all processes finished
+Mar-19 19:04:26.610 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Mar-19 19:04:26.611 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Mar-19 19:04:26.617 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Mar-19 19:04:26.618 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Mar-19 19:04:26.623 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=18; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=2m 23s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=5; peakCpus=32; peakMemory=0; ]
+Mar-19 19:04:26.766 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Mar-19 19:04:26.776 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Mar-19 19:04:26.776 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
